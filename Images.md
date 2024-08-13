@@ -21,3 +21,4 @@
 ![takeoff2](https://github.com/user-attachments/assets/dec73cc7-536f-4601-903b-60e239d28d18)
 ![takeoff2_shader Large](https://github.com/user-attachments/assets/77872d7e-5db8-44dc-80e4-8a23330d0c44)
 ![logo](https://github.com/user-attachments/assets/eff4744a-499b-4b54-9022-ef1891eea726)
+![logo](https://github.com/user-attachments/assets/636fbedc-86ab-4961-a9dc-f5c0ee01db96)
