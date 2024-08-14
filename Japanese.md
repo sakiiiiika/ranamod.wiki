@@ -1,6 +1,6 @@
 [![Minecraft Rana Mod -YouTube](https://github.com/user-attachments/assets/984aa8cc-cfc3-44a1-a70c-bc437c20ec47)](https://www.youtube.com/watch?v=BdFQrzem3ZQ)
 
-[だうんろーど](https://www.curseforge.com/minecraft/mc-mods/rana-mod/files)
+だうんろーど([CurseForge](https://www.curseforge.com/minecraft/mc-mods/rana-mod/files) / [Modrinth](https://modrinth.com/mod/rana-mod))
 
 # きのう
 
