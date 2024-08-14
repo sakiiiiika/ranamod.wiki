@@ -1,4 +1,4 @@
-![Mod Logo](https://github.com/user-attachments/assets/c84f9793-7c26-423a-8aab-8c1f80c17668)
+[![Minecraft Rana Mod -YouTube](https://github.com/user-attachments/assets/984aa8cc-cfc3-44a1-a70c-bc437c20ec47)](https://www.youtube.com/watch?v=BdFQrzem3ZQ)
 
 [だうんろーど](https://www.curseforge.com/minecraft/mc-mods/rana-mod/files)
 
