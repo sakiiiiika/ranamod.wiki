@@ -1,10 +1,10 @@
-![Mod Logo](https://github.com/user-attachments/assets/c9471e2f-c73e-4142-9d56-8a4206032b36)
+![Mod Logo](https://github.com/user-attachments/assets/c84f9793-7c26-423a-8aab-8c1f80c17668)
+
+[だうんろーど](https://www.curseforge.com/minecraft/mc-mods/rana-mod/files)
 
 # きのう
 
-このModは、かつてMinecraftに存在した、Indev時代の[Rana](https://minecraft.fandom.com/ja/wiki/Rana)を追加するModです
-
-いぢめないで
+このModは　かつてMinecraftにいた　Indevじだいの[Rana](https://minecraft.fandom.com/ja/wiki/Rana)を　ついかする　Modなの　いぢめないで
 
 ## どこに　いるの
 
@@ -18,21 +18,20 @@
 
 すいかが　だいすきなの　いぢめないで
 
-## どーやって　きずを　なおすの
+## いぢめちゃった！　どーしよう
 
 ![Recover HP](https://github.com/user-attachments/assets/222630a4-18e6-4b63-bc92-34d08aa0c095)
 
-はちみついりの　びんも　だいすきなの
+はちみつも　だいすきなの　きずが　なおります
 
-からのぼとるを　かえします　いぢめないで
+からのびんを　かえします　いぢめないで
 
-## なにが　できるの
+## らなちゃんの　つかいかた
 ![Drop](https://github.com/user-attachments/assets/ae763b58-50bf-40d7-8492-5ab07a6c8847)
 
 なんで　りんごが　おちてるの
-(きんのりんご　や　えんちゃんとされたきんのりんご　も　たまにおとすよ)
 
-いぢめないで
+たまに　きんのりんご　や　えんちゃんとされたきんのりんご　も　おちてるの　いぢめないで
 
 ## お〜わり
 
