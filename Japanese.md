@@ -1,6 +1,6 @@
 [![Minecraft Rana Mod -YouTube](https://github.com/user-attachments/assets/984aa8cc-cfc3-44a1-a70c-bc437c20ec47)](https://www.youtube.com/watch?v=BdFQrzem3ZQ)
 
-だうんろーど([CurseForge](https://www.curseforge.com/minecraft/mc-mods/rana-mod/files) / [Modrinth](https://modrinth.com/mod/rana-mod/versions))
+だうんろーど ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/rana-mod/files) / [Modrinth](https://modrinth.com/mod/rana-mod/versions))
 
 # きのう
 
@@ -42,7 +42,7 @@
 ![Apple factory](https://github.com/user-attachments/assets/29ff914e-d404-45ad-bedb-2307d9281149)
 
 ![Takeoff](https://github.com/user-attachments/assets/8bd74f8b-c8c0-4876-9be5-7c4c6d92a07f)
-(最後の2枚では Create Mod のアイテムを使用しています)
+(さいごの　にまいでは Create Mod のあいてむを　つかってるの)
 
 # 謝辞と利用許諾
 
@@ -70,6 +70,7 @@
 ---
 
 * Rana Resource Pack より、Ranaのテクスチャ (オリジナルの改作)
+* Ranaのモデルも上記のプロジェクトのものを元にしています
 
 https://www.curseforge.com/minecraft/texture-packs/rana-resource-pack
 
