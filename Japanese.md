@@ -27,11 +27,18 @@
 
 はちみつも　だいすきなの　きずを　なおすよ
 
-しかもね　はちみつを　くれるひとに　なつくの　たぶん
-
 からのびんを　かえします　いぢめないで
 
 ## らなちゃんの　つかいかた
+### なついて！
+![taming_rana2](https://github.com/user-attachments/assets/23013370-2188-4d3e-adf2-f947c5e48804)
+はちみつを　くれるひとに　なつくよ　いぢめないで
+
+### たたいて！
+![villager_trap](https://github.com/user-attachments/assets/3c067f1b-dd9b-4b3d-b1ec-a88d03822757)
+めーれー　されると　もぶを　たたくよ　いぢめないで
+
+### おっことす！
 ![Drop](https://github.com/user-attachments/assets/ae763b58-50bf-40d7-8492-5ab07a6c8847)
 
 なんで　りんごが　おちてるの
