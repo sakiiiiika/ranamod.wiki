@@ -25,3 +25,6 @@
 ![sitting_rana_shader2](https://github.com/user-attachments/assets/220d2f08-89aa-4625-917e-51fedca42a90)
 ![sitting_rana_shader3](https://github.com/user-attachments/assets/80a965cc-51fb-40f3-8287-cff4192a5685)
 ![taming_rana](https://github.com/user-attachments/assets/27ff1f49-e7a5-40cf-8f45-72ec97079145)
+![taming_rana2](https://github.com/user-attachments/assets/23013370-2188-4d3e-adf2-f947c5e48804)
+![villager_trap](https://github.com/user-attachments/assets/3c067f1b-dd9b-4b3d-b1ec-a88d03822757)
+![villager_trap2](https://github.com/user-attachments/assets/9ad8797b-54f8-4cf6-b7f6-494de2e63da5)
