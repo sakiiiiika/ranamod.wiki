@@ -38,6 +38,10 @@
 ![villager_trap](https://github.com/user-attachments/assets/3c067f1b-dd9b-4b3d-b1ec-a88d03822757)
 めーれー　されると　もぶを　たたくよ　いぢめないで
 
+### もたせて！
+![sword_rana](https://github.com/user-attachments/assets/f7e75707-e2d1-4813-88eb-bb5a5a2cb707)
+けんとか　おので　みぎくりっく　すると　そーびするよ　いぢめないで
+
 ### おっことす！
 ![Drop](https://github.com/user-attachments/assets/ae763b58-50bf-40d7-8492-5ab07a6c8847)
 
