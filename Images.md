@@ -30,3 +30,6 @@
 ![villager_trap](https://github.com/user-attachments/assets/3c067f1b-dd9b-4b3d-b1ec-a88d03822757)
 ![villager_trap2](https://github.com/user-attachments/assets/9ad8797b-54f8-4cf6-b7f6-494de2e63da5)
 ![villager_trap_shader](https://github.com/user-attachments/assets/c77c8275-0236-44cb-8a79-2d45770dfc66)
+![sword_rana](https://github.com/user-attachments/assets/f7e75707-e2d1-4813-88eb-bb5a5a2cb707)
+![sword_rana_shader](https://github.com/user-attachments/assets/5623d173-cfca-48e3-8f77-b49936bd84cf)
+![sword_rana_shader2](https://github.com/user-attachments/assets/fafa053d-b293-4b18-a459-62796727b7bf)
