@@ -1,9 +1,9 @@
-[![Minecraft Rana Mod -YouTube](https://github.com/user-attachments/assets/984aa8cc-cfc3-44a1-a70c-bc437c20ec47)](https://www.youtube.com/watch?v=p2_jLGsLhfU)
+[![Minecraft Rana Mod -YouTube](img/title_video.png)](https://www.youtube.com/watch?v=p2_jLGsLhfU)
 
 だうんろーど
 
-[![CurseForge](https://github.com/user-attachments/assets/139bfe94-15e7-4c22-bf66-e85f730bb6eb)](https://www.curseforge.com/minecraft/mc-mods/rana-mod/files)
-[![Modrinth](https://github.com/user-attachments/assets/629b5e07-adb4-4a5f-a43b-70fd75d15903)](https://modrinth.com/mod/rana-mod/versions)
+[![CurseForge](img/curseforge.png)](https://www.curseforge.com/minecraft/mc-mods/rana-mod/files)
+[![Modrinth](img/modrinth.png)](https://modrinth.com/mod/rana-mod/versions)
 
 # きのう
 
@@ -11,19 +11,19 @@
 
 ## どこに　いるの
 
-![Spawn](https://github.com/user-attachments/assets/9465938e-658c-4ee2-9f43-2dd688db578c)
+![Spawn](img/spawn.png)
 
 どこにでも　いるの　いぢめないで
 
 ## どーやって　ふやすの
 
-![Breed](https://github.com/user-attachments/assets/75efc15b-47ab-4d10-a0d8-ef8b92afe89b)
+![Breed](img/breed.png)
 
 すいかが　だいすきなの　いぢめないで
 
 ## いぢめちゃった！　どーしよう
 
-![Recover HP](https://github.com/user-attachments/assets/222630a4-18e6-4b63-bc92-34d08aa0c095)
+![Recover HP](img/recoverHealth.png)
 
 はちみつも　だいすきなの　きずを　なおすよ
 
@@ -31,19 +31,19 @@
 
 ## らなちゃんの　つかいかた
 ### なついて！
-![taming_rana2](https://github.com/user-attachments/assets/23013370-2188-4d3e-adf2-f947c5e48804)
+![taming_rana2](img/taming_rana2.png)
 はちみつを　くれるひとに　なつくよ　いぢめないで
 
 ### たたいて！
-![villager_trap](https://github.com/user-attachments/assets/3c067f1b-dd9b-4b3d-b1ec-a88d03822757)
+![villager_trap](img/villager_trap.png)
 めーれー　されると　もぶを　たたくよ　いぢめないで
 
 ### もたせて！
-![sword_rana](https://github.com/user-attachments/assets/f7e75707-e2d1-4813-88eb-bb5a5a2cb707)
+![sword_rana](img/sword_rana.png)
 けんとか　おので　みぎくりっく　すると　そーびするよ　いぢめないで
 
 ### おっことす！
-![Drop](https://github.com/user-attachments/assets/ae763b58-50bf-40d7-8492-5ab07a6c8847)
+![Drop](img/drop.png)
 
 なんで　りんごが　おちてるの
 
@@ -51,13 +51,13 @@
 
 ## お〜わり
 
-![Gameover](https://github.com/user-attachments/assets/d3bbe029-8c26-4a0d-8657-0b8955029cd2)
+![Gameover](img/gameover.png)
 
 ほかには　なーんにも　できません　いぢめないで
 
-![Apple factory](https://github.com/user-attachments/assets/29ff914e-d404-45ad-bedb-2307d9281149)
+![Apple factory](img/appleFactory.png)
 
-![Takeoff](https://github.com/user-attachments/assets/8bd74f8b-c8c0-4876-9be5-7c4c6d92a07f)
+![Takeoff](img/takeoff2.png)
 (さいごの　にまいでは Create Mod のあいてむを　つかってるの)
 
 # 謝辞と利用許諾
